@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "При использовании материалов сошлитесь на рукопись."
+title: 'Обнаружение кратковременного снижения подачи филамента при FDM-печати внешних стенок по видео с неподвижной камеры. Сравнение CNN и CNN-GRU'
+authors:
+  - family-names: Карапетян
+    given-names: Эммануэль Артакович
+    affiliation: НИТУ МИСИС
+  - family-names: Булычев
+    given-names: Никита Андреевич
+    affiliation: НИТУ МИСИС
+repository-code: https://github.com/m2207460/fdm-feed-reduction-paper
+preferred-citation:
+  type: unpublished
+  title: 'Обнаружение кратковременного снижения подачи филамента при FDM-печати внешних стенок по видео с неподвижной камеры. Сравнение CNN и CNN-GRU'
+  authors:
+    - family-names: Карапетян
+      given-names: Эммануэль Артакович
+    - family-names: Булычев
+      given-names: Никита Андреевич
+  year: 2026
+  url: https://github.com/m2207460/fdm-feed-reduction-paper/blob/main/article.pdf

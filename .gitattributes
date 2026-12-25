@@ -1,0 +1,5 @@
+* text=auto eol=lf
+misisarticle.cls -text
+*.pdf binary
+*.jpg binary
+*.png binary
